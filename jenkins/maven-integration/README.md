@@ -97,11 +97,17 @@ Before running the jobs:
   - Select **Git**.
   - **Repository URL:** `https://github.com/dillibabugs/DevOpsCodeDemo-maven.git`
   - **Branch Specifier:** `*/master` (or `master`)
+    
+    <img width="1236" height="779" alt="image" src="https://github.com/user-attachments/assets/cfd17437-0e5c-49aa-86a6-ef153978923b" />
+
 - **Build Steps:**
   - Click **Add build step** > **Invoke top-level Maven targets**.
   - **Maven Version:** `maven`
   - **Goals:** `package` (runs `default` lifecycle phases through `package` and creates the artifact in `target/`)
 - Click **Save**, then click **Build Now** and verify **Console Output**.
+
+<img width="1287" height="617" alt="image" src="https://github.com/user-attachments/assets/f82f36d3-d54f-4f5e-a576-aba91b14275a" />
+
 
 ---
 

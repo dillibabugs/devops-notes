@@ -127,11 +127,18 @@ Before running the jobs:
   - Click **Add build step** > **Invoke top-level Maven targets**.
   - **Maven Version:** `maven`
   - **Goals:** `pmd:pmd` (runs PMD static code analysis and writes the report)
+ 
+<img width="1161" height="439" alt="image" src="https://github.com/user-attachments/assets/166365b4-1880-4a1c-900d-af825e1955bc" />
+
+
 - **Post-build Actions:**
   - Click **Add post-build action** > **Record compiler warnings and static analysis results**.
   - **Tool:** `PMD`
   - **Report File Pattern:** `**/pmd.xml`
 - Click **Save**, then click **Build Now** and review the PMD analysis report and **Console Output**.
+
+<img width="1253" height="852" alt="image" src="https://github.com/user-attachments/assets/318354e5-c9fb-4a66-923a-262896760479" />
+
 
 ---
 
@@ -156,6 +163,9 @@ Before running the jobs:
   - **Projects to build:** `JenkinsMavenIntegration`
   - **Trigger condition:** Select **Trigger only if build is stable** (other options: *Trigger even if the build is unstable*, *Trigger even if the build fails*).
 - Click **Save**, then click **Build Now** and verify that `JenkinsMavenIntegration` is triggered automatically when the build is stable.
+
+<img width="1295" height="891" alt="image" src="https://github.com/user-attachments/assets/6fa86fb6-89e6-45bb-8ace-6a9252925bc5" />
+
 
 ---
 
